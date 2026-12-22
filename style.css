@@ -39,7 +39,7 @@ section{
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background: url(./img/gol.jpg)no-repeat;
+    background: url(./gol.jpg)no-repeat;
     background-position: center;
 }
 .main h2{
@@ -170,7 +170,7 @@ text-align: center;
  align-items: flex-start;
  padding: 40px 6%;
  direction: rtl;
- background-image: url(./img/ba-pl.png);
+ background-image: url(./ba-pl.png);
  background-size: cover;
  background-repeat: no-repeat;
  background-position: center;
@@ -228,7 +228,7 @@ text-align: center;
     align-items: center;
     padding-top: 140px;
     padding-right: 40px;
-    background: url(./img/prof.jpg)no-repeat;
+    background: url(./prof.jpg)no-repeat;
     background-position: center;
     position: relative;
 }
